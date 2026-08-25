@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+       <title>Program Kasir</title>
+    </head>
+
+    <h2>PROGRAM KASIR INDOMARET</h2>
+
+    <form>
+        <label>Nama Barang</label>
+        <input type="text">
+        <br><br>
+
+        <label>Harga Satuan</label>
+        <input type="number" id="harga satuan">
+        <br><br>
+
+        <label>Jumlah Beli</label>
+        <input type="number" id="jumlah beli">
+        <br><br>
+
+        <label>Diskon</label>
+        <input type="number" id="diskon">
+        <br><br>
+
+        <label>cash</label>
+        <input type="number" id="cash">
+        <br><br>
+
+    <button type="button" onclick="
+        let a = Number(document.getElementById('harga satuan').value);
+        let b = Number(document.getElementById('jumlah beli').value);
+        let c = Number(document.getElementById('diskon').value);
+        let d = Number(document.getElementById('cash').value);
+
+        let total = (a * b) - ((a * b) * (c / 100));
+        let kembalian = d - total;
+        
+        document.getElementById('total').value = total;
+        document.getElementById('kembalian').value = kembalian;
+
+        ">
+        Hitung
+    </button>
+        <br><br>
+
+         <label>total:</label>
+         <input type="number" id="total" readonly>
+         <br><br>
+
+         <label>kembalian :</label>
+         <input type="number" id="kembalian" readonly>
+</form>
+
+
+</html>

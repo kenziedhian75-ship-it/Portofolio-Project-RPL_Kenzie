@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hitung BB Ideal</title>
+</head>
+<body>
+
+    <h2>Hitung Berat Badan Ideal</h2>
+
+    <form>
+        <label>Tinggi Badan (cm) :</label>
+        <input type="number" id="tinggi">
+        <br><br>
+
+        <button type="button" onclick="
+            let t = Number(document.getElementById('tinggi').value);
+            let hasil = (t - 100) - ((t - 100) * 0.10);
+            document.getElementById('bbIdeal').value = hasil;
+        ">Hitung</button>
+        <br><br>
+
+        <label>BB Ideal (kg) :</label>
+        <input type="number" id="bbIdeal" readonly>
+    </form>
+
+</body>
+</html>
